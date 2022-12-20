@@ -7,7 +7,7 @@ CetKaikの説明は[こちら](https://www.google.com/search?q=cetkaik&oq=cetkai
 
 V1構成図のページを見てください。
 
-# TODO. issue 管理
+# TODOと issue の管理
 
 個別のrepositoryに属さないcetkaik アプリ全体の TODOやissue, ロードマップは は　こちらで管理されています（管理されているところへのリンクを貼る）
 
